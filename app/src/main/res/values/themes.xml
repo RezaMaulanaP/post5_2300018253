@@ -1,0 +1,6 @@
+<resources>
+    <style name="Base.Theme.Post5_2300018253" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.Post5_2300018253" parent="Base.Theme.Post5_2300018253" />
+</resources>

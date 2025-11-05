@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">post5_2300018253</string>
+    <string name="tambah_post">Tambah Post</string>
+    <string name="menu">Menu</string>
+    <string name="gambar_postingan">Gambar Postingan</string>
+    <string name="edit_post">Edit Post</string>
+    <string name="tambah_post_baru">Tambah Post Baru</string>
+    <string name="username">Username</string>
+    <string name="tulis_caption">Tulis caption…</string>
+    <string name="tambah_gambar">Tambah Gambar</string>
+    <string name="preview_gambar">Preview Gambar</string>
+</resources>
